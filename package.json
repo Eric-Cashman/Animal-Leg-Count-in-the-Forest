@@ -1,0 +1,17 @@
+{
+  "name": "animal-legs-counter",
+  "version": "1.0.0",
+  "description": "4-legged animal counter - coding interview solution",
+  "main": "countAnimalLegs.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["coding-interview", "javascript", "unit-tests"],
+  "author": "Eric Cashman",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
+
